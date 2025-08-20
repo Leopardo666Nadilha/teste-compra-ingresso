@@ -1,1 +1,1 @@
-Only javascript part is made by me. HTML and CSS was made by Alura.
+I only made the JavaScript part; the HTML and CSS were made by Alura.
